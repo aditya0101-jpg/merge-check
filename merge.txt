@@ -28,3 +28,5 @@ check merge
 
 
 prajwal kore
+git pull at line-15
+git push at line-10
